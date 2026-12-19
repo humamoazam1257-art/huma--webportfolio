@@ -15,3 +15,22 @@ if (menuToggle && navLinks) {
     });
   });
 }
+const yearEl = document.getElementById("year");
+if (yearEl) {
+  yearEl.textContent = new Date().getFullYear();
+}
+
+const copyBtn = document.getElementById("copy-email-btn");
+const copyStatus = document.getElementById("copy-status");
+
+if (copyBtn && copyStatus) {
+  copyBtn.addEventListener("click", async () => {
+    const email = "humamoazam1257@gmail.com";
+    try {
+      await navigator.clipboard.writeText(email);
+      copyStatus.textContent = "Email copied!";
+    } catch {
+      copyStatus.textContent = email;
+    }
+  });
+}
