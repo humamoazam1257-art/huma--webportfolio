@@ -76,7 +76,17 @@
 
     <section id="projects" class="section container">
       <h2>Featured Projects</h2>
+      <div class="hero-actions" role="group" aria-label="Filter projects">
+  <button type="button" class="btn btn-secondary filter-btn active" data-filter="all">All</button>
+  <button type="button" class="btn btn-secondary filter-btn" data-filter="frontend">Frontend</button>
+  <button type="button" class="btn btn-secondary filter-btn" data-filter="fullstack">Full Stack</button>
+  <button type="button" class="btn btn-secondary filter-btn" data-filter="ai">AI / Research</button>
+  </div>
       <div class="projects-grid">
+        <article class="card" data-category="ai">
+  <h3>InsectoADMET</h3>
+  <p>AI-assisted, single-click chemical screening platform for insect-specific molecular docking, interaction analysis, and ADMET profiling.</p>
+  </article>
         <article class="card">
           <h3>Responsive Portfolio Web App</h3>
           <p>Mobile-first personal portfolio built with semantic HTML5, CSS Grid/Flexbox, and smooth navigation.</p>
@@ -112,4 +122,5 @@
 
   <script src="script.js"></script>
 </body>
+</html>
 </html>
